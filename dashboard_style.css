@@ -1,0 +1,38 @@
+/* Native Streamlit tables have no column-alignment option. Scope these rules
+   to named dashboard containers, selected through their documented keys. */
+:is([class*="st-key-finance-last-"] table tr > :last-child,
+    [class*="st-key-finance-3-"] table tr > :nth-child(3),
+    [class*="st-key-finance-4-"] table tr > :nth-child(4),
+    [class*="st-key-finance-5-"] table tr > :nth-child(5)) {
+    font-variant-numeric: tabular-nums;
+    /* Streamlit applies its default alignment inline. */
+    text-align: right !important;
+    white-space: nowrap;
+}
+:is([class*="st-key-finance-last-"] table tr > :last-child,
+    [class*="st-key-finance-3-"] table tr > :nth-child(3),
+    [class*="st-key-finance-4-"] table tr > :nth-child(4),
+    [class*="st-key-finance-5-"] table tr > :nth-child(5)) p {
+    text-align: right;
+    white-space: nowrap;
+}
+[class*="st-key-finance-3-review-"] table tr > :first-child p,
+[class*="st-key-finance-3-review-"][class$="-human_review"] table tr > :nth-child(6) p {
+    white-space: nowrap;
+}
+[class*="st-key-dashboard-cards-"] {
+    font-variant-numeric: tabular-nums;
+}
+
+/* Layer important sections on either native theme without targeting Streamlit internals. */
+[class*="st-key-dashboard-panel-"] {
+    background: light-dark(#FFFFFF, #111C2E);
+    border-radius: .95rem;
+}
+
+
+/* Keep evidence prose readable. Native tables scroll within their own frame. */
+:is([class*="st-key-finance-3-review-"][class$="-hold"],
+    [class*="st-key-finance-3-review-"][class$="-data_review"]) table {
+    min-inline-size: 68rem;
+}
