@@ -1,0 +1,7 @@
+Rule_ID,Rule_Name,Minimum_Days_Overdue,Maximum_Days_Overdue,Action_Type,Reminder_Level,Approval_Required,Exclude_Active_Disputes,Minimum_Reminder_Interval_Days,Rule_Status
+R0,Courtesy reminder,-7,-7,Send reminder,0,False,True,7,Active
+R1,First reminder,1,14,Send reminder,1,False,True,7,Active
+R2,Second reminder,15,30,Send reminder,2,False,True,7,Active
+R3,Formal collection reminder,31,60,Send reminder,3,False,True,7,Active
+R4,Final reminder,61,90,Send reminder,4,False,True,7,Active
+R5,Recommend external collection,91,,Recommend escalation,5,True,True,7,Active

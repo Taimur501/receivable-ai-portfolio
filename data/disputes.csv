@@ -1,0 +1,73 @@
+Dispute_ID,Invoice_ID,Customer_ID,Dispute_Date,Disputed_Amount,Dispute_Category,Dispute_Description,Dispute_Status,Resolution_Date,Resolution_Notes
+D00853,INV-00853,C0040,2026-04-05,910.82,Incorrect invoice details,The billing address still shows our former office.,Resolved,2026-04-07,Buyer accepted supporting documents.
+D00865,INV-00865,C0189,2026-04-09,837.48,Pricing error,The unit price differs from our signed quotation.,Resolved,2026-04-11,Buyer accepted supporting documents.
+D00571,INV-00571,C0078,2026-04-15,7459.61,Delivery issue,The second pallet has not reached our warehouse.,Resolved,2026-04-17,Buyer accepted supporting documents.
+D00563,INV-00563,C0001,2026-04-20,27727.86,Product quality,Several components failed incoming inspection.,Resolved,2026-04-22,Buyer accepted supporting documents.
+D00344,INV-00344,C0073,2026-06-05,10912.24,Incorrect invoice details,The billing address still shows our former office.,Resolved,2026-06-07,Buyer accepted supporting documents.
+D00590,INV-00590,C0055,2026-06-12,4149.85,Pricing error,The unit price differs from our signed quotation.,Resolved,2026-06-14,Buyer accepted supporting documents.
+D00922,INV-00922,C0188,2026-06-19,17019.46,Missing purchase order,Our purchasing team cannot locate the PO on this bill.,Resolved,2026-06-21,Buyer accepted supporting documents.
+D00846,INV-00846,C0183,2026-07-02,2612.83,Missing purchase order,Our purchasing team cannot locate the PO on this bill.,Resolved,2026-07-04,Buyer accepted supporting documents.
+D00192,INV-00192,C0038,2026-07-23,20699.91,Product quality,Several components failed incoming inspection.,Resolved,2026-07-25,Buyer accepted supporting documents.
+D00993,INV-00993,C0062,2026-08-15,5347.67,Incorrect invoice details,The billing address still shows our former office.,Resolved,2026-08-17,Buyer accepted supporting documents.
+D00681,INV-00681,C0114,2026-08-19,14107.58,Pricing error,The unit price differs from our signed quotation.,Resolved,2026-08-21,Buyer accepted supporting documents.
+D00419,INV-00419,C0177,2026-08-23,584.16,Delivery issue,The second pallet has not reached our warehouse.,Open,,
+D00478,INV-00478,C0123,2026-08-23,1426.16,Missing purchase order,Our purchasing team cannot locate the PO on this bill.,Open,,
+D00813,INV-00813,C0056,2026-08-23,7001.00,Missing purchase order,Our purchasing team cannot locate the PO on this bill.,Open,,
+D00316,INV-00316,C0032,2026-08-24,2646.71,Incorrect invoice details,The billing address still shows our former office.,Open,,
+D00686,INV-00686,C0147,2026-08-25,23942.05,Missing purchase order,Our purchasing team cannot locate the PO on this bill.,Open,,
+D00778,INV-00778,C0146,2026-08-26,200.55,Missing purchase order,Our purchasing team cannot locate the PO on this bill.,Open,,
+D00370,INV-00370,C0142,2026-08-30,14033.69,Pricing error,The unit price differs from our signed quotation.,Open,,
+D00624,INV-00624,C0143,2026-08-30,495.93,Delivery issue,The second pallet has not reached our warehouse.,Open,,
+D00885,INV-00885,C0188,2026-08-30,1259.69,Product quality,Several components failed incoming inspection.,Open,,
+D00793,INV-00793,C0140,2026-09-01,3226.20,Pricing error,The unit price differs from our signed quotation.,Resolved,2026-09-03,Buyer accepted supporting documents.
+D00628,INV-00628,C0072,2026-09-05,4220.04,Missing purchase order,Our purchasing team cannot locate the PO on this bill.,Open,,
+D00677,INV-00677,C0127,2026-09-06,3736.80,Missing purchase order,Our purchasing team cannot locate the PO on this bill.,Open,,
+D00848,INV-00848,C0096,2026-09-07,1247.53,Missing purchase order,Our purchasing team cannot locate the PO on this bill.,Open,,
+D00144,INV-00144,C0160,2026-09-09,10925.95,Pricing error,The unit price differs from our signed quotation.,Open,,
+D00559,INV-00559,C0020,2026-09-11,10518.73,Incorrect invoice details,The billing address still shows our former office.,Open,,
+D00575,INV-00575,C0085,2026-09-11,2280.09,Pricing error,The unit price differs from our signed quotation.,Resolved,2026-09-13,Buyer accepted supporting documents.
+D00771,INV-00771,C0027,2026-09-12,2497.24,Delivery issue,The second pallet has not reached our warehouse.,Open,,
+D00039,INV-00039,C0176,2026-09-18,568.49,Product quality,Several components failed incoming inspection.,Open,,
+D00558,INV-00558,C0120,2026-09-20,1417.67,Delivery issue,The second pallet has not reached our warehouse.,Open,,
+D00352,INV-00352,C0007,2026-09-21,214.29,Pricing error,The unit price differs from our signed quotation.,Open,,
+D00477,INV-00477,C0165,2026-09-21,865.41,Delivery issue,The second pallet has not reached our warehouse.,Open,,
+D00044,INV-00044,C0013,2026-09-22,2807.37,Incorrect invoice details,The billing address still shows our former office.,Open,,
+D00445,INV-00445,C0160,2026-09-25,9250.02,Delivery issue,The second pallet has not reached our warehouse.,Open,,
+D00606,INV-00606,C0018,2026-09-27,7705.33,Incorrect invoice details,The billing address still shows our former office.,Resolved,2026-09-29,Buyer accepted supporting documents.
+D00520,INV-00520,C0083,2026-09-28,829.63,Delivery issue,The second pallet has not reached our warehouse.,Open,,
+D00123,INV-00123,C0013,2026-09-29,8549.47,Delivery issue,The second pallet has not reached our warehouse.,Open,,
+D00323,INV-00323,C0016,2026-10-02,793.09,Pricing error,The unit price differs from our signed quotation.,Resolved,2026-10-04,Buyer accepted supporting documents.
+D00802,INV-00802,C0014,2026-10-06,847.93,Delivery issue,The second pallet has not reached our warehouse.,Open,,
+D00453,INV-00453,C0080,2026-10-12,15461.19,Incorrect invoice details,The billing address still shows our former office.,Open,,
+D00181,INV-00181,C0038,2026-10-14,4884.99,Missing purchase order,Our purchasing team cannot locate the PO on this bill.,Open,,
+D00322,INV-00322,C0105,2026-10-14,13515.24,Pricing error,The unit price differs from our signed quotation.,Open,,
+D00840,INV-00840,C0073,2026-10-16,1867.87,Product quality,Several components failed incoming inspection.,Resolved,2026-10-18,Buyer accepted supporting documents.
+D00009,INV-00009,C0089,2026-10-20,1279.55,Delivery issue,The second pallet has not reached our warehouse.,Open,,
+D00365,INV-00365,C0011,2026-10-21,1470.02,Product quality,Several components failed incoming inspection.,Open,,
+D00135,INV-00135,C0193,2026-10-23,1553.98,Product quality,Several components failed incoming inspection.,Resolved,2026-10-25,Buyer accepted supporting documents.
+D00308,INV-00308,C0189,2026-10-23,1349.65,Pricing error,The unit price differs from our signed quotation.,Open,,
+D00702,INV-00702,C0107,2026-10-24,7061.63,Pricing error,The unit price differs from our signed quotation.,Open,,
+D00960,INV-00960,C0067,2026-10-27,899.69,Missing purchase order,Our purchasing team cannot locate the PO on this bill.,Open,,
+D00001,INV-00001,C0169,2026-10-29,5826.71,Delivery issue,The second pallet has not reached our warehouse.,Resolved,2026-10-31,Buyer accepted supporting documents.
+D00767,INV-00767,C0097,2026-10-30,1747.67,Incorrect invoice details,The billing address still shows our former office.,Open,,
+D00765,INV-00765,C0165,2026-11-01,9218.94,Delivery issue,The second pallet has not reached our warehouse.,Open,,
+D00098,INV-00098,C0035,2026-11-03,4908.69,Pricing error,The unit price differs from our signed quotation.,Open,,
+D00743,INV-00743,C0179,2026-11-04,9062.37,Product quality,Several components failed incoming inspection.,Open,,
+D00062,INV-00062,C0114,2026-11-07,15470.87,Product quality,Several components failed incoming inspection.,Open,,
+D00492,INV-00492,C0074,2026-11-13,24551.13,Missing purchase order,Our purchasing team cannot locate the PO on this bill.,Open,,
+D00067,INV-00067,C0112,2026-11-17,2077.71,Delivery issue,The second pallet has not reached our warehouse.,Resolved,2026-11-19,Buyer accepted supporting documents.
+D00095,INV-00095,C0111,2026-11-23,2807.82,Incorrect invoice details,The billing address still shows our former office.,Open,,
+D00980,INV-00980,C0053,2026-11-23,6425.21,Pricing error,The unit price differs from our signed quotation.,Open,,
+D00320,INV-00320,C0174,2026-11-24,3581.22,Incorrect invoice details,The billing address still shows our former office.,Open,,
+D00888,INV-00888,C0145,2026-11-28,12142.75,Missing purchase order,Our purchasing team cannot locate the PO on this bill.,Open,,
+D00226,INV-00226,C0036,2026-11-29,6316.32,Product quality,Several components failed incoming inspection.,Open,,
+D00538,INV-00538,C0120,2026-12-01,2008.33,Product quality,Several components failed incoming inspection.,Open,,
+D00266,INV-00266,C0025,2026-12-02,1429.47,Missing purchase order,Our purchasing team cannot locate the PO on this bill.,Resolved,2026-12-04,Buyer accepted supporting documents.
+D00586,INV-00586,C0189,2026-12-03,1131.85,Pricing error,The unit price differs from our signed quotation.,Resolved,2026-12-05,Buyer accepted supporting documents.
+D00017,INV-00017,C0007,2026-12-05,1801.14,Incorrect invoice details,The billing address still shows our former office.,Open,,
+D00792,INV-00792,C0044,2026-12-05,2747.32,Delivery issue,The second pallet has not reached our warehouse.,Open,,
+D00305,INV-00305,C0075,2026-12-07,272.56,Pricing error,The unit price differs from our signed quotation.,Resolved,2026-12-09,Buyer accepted supporting documents.
+D00378,INV-00378,C0183,2026-12-14,20401.63,Missing purchase order,Our purchasing team cannot locate the PO on this bill.,Open,,
+D00145,INV-00145,C0077,2026-12-17,7906.49,Missing purchase order,Our purchasing team cannot locate the PO on this bill.,Open,,
+D00881,INV-00881,C0194,2026-12-17,2251.18,Pricing error,The unit price differs from our signed quotation.,Open,,
+D00935,INV-00935,C0021,2026-12-17,6200.01,Incorrect invoice details,The billing address still shows our former office.,Open,,
