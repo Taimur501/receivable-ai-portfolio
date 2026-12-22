@@ -1,6 +1,6 @@
 # Receivable AI
 
-Receivable AI is a planned accounts receivable and collections application. Its goals are to help finance teams reconcile open balances, spot overdue invoices, prioritize follow-up and spend less time drafting customer communications.
+Receivable AI is a an accounts receivable and collections application. Its goals are to help finance teams reconcile open balances, spot overdue invoices, prioritize follow-up and spend less time drafting customer communications.
 
 **Current status.** Phase 1 includes a synthetic Excel workbook, eight CSV files and their validation tests. The Phase 2 command-line reader compares a Google Sheet against these files in memory. A live read requires local Google consent. Database imports, a dashboard and customer messaging remain planned.
 
